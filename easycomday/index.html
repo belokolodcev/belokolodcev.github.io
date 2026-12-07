@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Директ для ИЗИ КОМ ДЭЙ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE proposal to the client's marketer, in the visual language of their own conference site
+   IDEA a page from the easycomday.ru world: night canvas, purple glow, lime pills, sparkles, wavy underline
+   PICTURE countdown band of 67 days split into sales phases, in their palette
+   COLOUR canvas #15130F / #FAFAF7, lime #D9FF65, purple #AD52FF, lavender and pink as support
+   TYPE Unbounded 800 (stand-in for their wide TT Travels) + Onest
+   LAYOUT hero: chips, title, lede and four figures, countdown full width; phone: everything stacks */
+:root{color-scheme:light dark;--bg:light-dark(#FAFAF7,#15130F);--paper:light-dark(#FFFFFF,#211E1A);--ink:light-dark(#252525,#FFFFFF);--body:light-dark(#555555,#E4E4E4);--mute:light-dark(#727272,#A4A4A4);--line:light-dark(#E3E3E3,rgba(255,255,255,.12));--chip:light-dark(rgba(37,37,37,.06),rgba(255,255,255,.09));--acc:light-dark(#7513CD,#E0BFFF);--lime:#D9FF65;--purple:#AD52FF;--lav:#E3D0FF;--pink:#FE9FB0;--night:#15130F}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto;position:relative}
+h1,h2,.big{font-family:Unbounded,Onest,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(32px,5.4vw,64px);margin:18px 0 18px;max-width:15em}
+h2{font-size:clamp(23px,2.8vw,36px);margin:0 0 16px;max-width:22em}
+h3{font-family:Unbounded,sans-serif;font-weight:600;font-size:17px;margin:0 0 8px;letter-spacing:-.01em}
+p{margin:0 0 12px;max-width:68ch;color:var(--body)}
+b{color:var(--ink)}
+.note{font-size:13.5px;color:var(--mute)}
+.wave{background:linear-gradient(transparent,transparent) ;text-decoration:underline wavy var(--purple);text-decoration-thickness:4px;text-underline-offset:.18em;text-decoration-skip-ink:none}
+.hero{background:radial-gradient(60% 70% at 85% 10%,rgba(173,82,255,.38),transparent 70%),radial-gradient(40% 50% at 5% 95%,rgba(173,82,255,.22),transparent 70%),var(--night);color:#fff}
+.hero p{color:#E4E4E4}.hero b{color:#fff}.hero .note{color:#A4A4A4}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:500;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);white-space:nowrap}
+.chip.p{background:var(--lav);color:#252525;border-color:var(--lav)}
+.chip.l{background:var(--lime);color:#252525;border-color:var(--lime)}
+.lede{font-size:18px;max-width:58ch}
+.spark{position:absolute;width:26px;height:26px;fill:#fff;opacity:.9}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:18px 28px;margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2)}
+.big{font-size:clamp(28px,3.6vw,42px);display:block;white-space:nowrap;color:var(--lime)}
+.kpis span{font-size:14.5px;display:block;max-width:23ch;color:#E4E4E4}
+.board{margin-top:34px}
+.track{display:flex;height:128px;border-radius:22px;overflow:hidden;gap:4px}
+.seg{padding:12px 14px;color:#252525;font-size:13.5px;line-height:1.25;display:flex;flex-direction:column;justify-content:space-between;border-radius:6px}
+.seg:first-child{border-radius:22px 6px 6px 22px}.seg:last-child{border-radius:6px 22px 22px 6px}
+.seg b{font-family:Unbounded,sans-serif;font-size:15px;white-space:nowrap;color:inherit}
+.phases{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:16px}
+.phases div{font-size:14px;color:#E4E4E4}
+.phases i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.phases strong{display:block;color:#fff}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;gap:8px;overflow-x:auto;white-space:nowrap}
+.nav a{color:var(--ink);text-decoration:none;flex:none;padding:7px 14px;border-radius:999px;background:var(--chip);font-size:14px}
+.nav a:hover{background:var(--lime);color:#252525}
+.alt{background:var(--paper)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:22px}
+.alt .card{background:var(--bg)}
+.call{background:var(--lime);color:#252525;border-radius:24px;padding:20px 22px}
+.call p,.call b{color:#252525}.call p:last-child{margin:0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:11px 10px 11px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--body)}
+th{font-weight:500;color:var(--mute);font-size:14px}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.mix{display:grid;gap:16px;margin-top:22px}
+.row{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr) 3.4em;gap:14px;align-items:center}
+.row .t{font-weight:700;color:var(--ink)}
+.row small{display:block;color:var(--mute);font-size:13.5px;line-height:1.35}
+.bar{height:30px;background:var(--chip);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:var(--purple)}
+.bar i.l{background:var(--lime)}
+.pct{font-family:Unbounded,sans-serif;font-weight:800;font-size:17px;text-align:right}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:18px}
+ol,ul{padding-left:1.2em;margin:0 0 12px;max-width:72ch;color:var(--body)}
+li{margin-bottom:9px}
+li::marker{color:var(--purple);font-weight:700}
+.deep{background:radial-gradient(50% 60% at 90% 0%,rgba(173,82,255,.45),transparent 70%),#3F0078;color:#fff}
+.deep p,.deep td{color:#EFDDFF}.deep b,.deep h2{color:#fff}.deep th{color:#D3A3FF}.deep td,.deep th{border-color:rgba(255,255,255,.16)}.deep .note{color:#D3A3FF}
+.end{background:var(--lime);color:#252525}
+.end p,.end b{color:#252525}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){
+ .track{flex-direction:column;height:auto;border-radius:18px}
+ .seg,.seg:first-child,.seg:last-child{flex:none!important;flex-direction:row;align-items:center;gap:10px;min-height:44px;border-radius:6px}
+ .phases{grid-template-columns:minmax(0,1fr)}
+ .row{grid-template-columns:minmax(0,1fr) 3em}.row .bar{grid-column:1/-1;grid-row:2}
+ .spark{display:none}
+ table{font-size:13.5px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:12px;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}
+}
+@media (prefers-reduced-motion:no-preference){.spark{animation:tw 3.5s ease-in-out infinite}@keyframes tw{50%{opacity:.35;transform:scale(.8)}}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="in">
+  <svg class="spark" style="right:4%;top:-6px" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 6.4 5.6 11.2 12 12-6.4.8-11.2 5.6-12 12-.8-6.4-5.6-11.2-12-12 6.4-.8 11.2-5.6 12-12z"/></svg>
+  <svg class="spark" style="right:22%;top:150px;width:16px;height:16px;fill:var(--lime)" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 6.4 5.6 11.2 12 12-6.4.8-11.2 5.6-12 12-.8-6.4-5.6-11.2-12-12 6.4-.8 11.2-5.6 12-12z"/></svg>
+  <div class="chips"><span class="chip l">ИЗИ КОМ ДЭЙ × Яндекс Директ</span><span class="chip p">12–13 февраля 2027</span><span class="chip">стратегия от 7 декабря</span></div>
+  <h1>Как продать билеты через Директ за <span class="wave">67 дней</span></h1>
+  <p class="lede">Конференцию про комьюнити в Яндексе почти не ищут, поэтому аудиторию нужно находить, а не ловить. Основа: ваша база, похожие на неё люди и профессиональные аудитории в Рекламной сети. Поиск добавляет дешёвые клики с потолком цены.</p>
+  <div class="kpis">
+   <div><b class="big">7 дней</b><span>от согласования до запуска рекламы</span></div>
+   <div><b class="big">0 показов</b><span>в месяц по «конференция комьюнити» в Петербурге</span></div>
+   <div><b class="big">211</b><span>участников 2026: готовый сегмент для ретаргетинга и похожих</span></div>
+   <div><b class="big">≈2 000 ₽</b><span>ориентир цены одного проданного билета при чеке 6–7 тыс. ₽</span></div>
+  </div>
+  <div class="board" aria-label="Календарь продаж до конференции">
+   <div class="track" id="track"></div>
+   <div class="phases" id="phases"></div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Разделы">
+ <a href="#result">Результат</a><a href="#channels">Каналы</a><a href="#search">Поиск</a><a href="#rivals">Конкуренты</a><a href="#budget">Бюджет</a><a href="#tech">Запуск</a><a href="#site">Сайт</a><a href="#questions">Вопросы</a>
+</nav>
+
+<section class="band" id="result">
+ <div class="in two">
+  <div>
+   <h2>Считаем проданные билеты, а не просто заявки</h2>
+   <p>Для конференции контакт без покупки ничего не стоит. Поэтому главная цель: оплата билета. Контакты из формы «напомнить, когда цена вырастет» тоже собираем. Они дешёвые, а превращать их в покупки будете вы, письмами и в Telegram.</p>
+   <div class="call"><p><b>Почему так:</b> если учить рекламу на дешёвых лидах, Директ найдёт людей, которые охотно оставляют почту и не покупают. Когда ваша CRM связана с Метрикой, оплаты попадают туда сами. Реклама учится искать покупателей, а мы видим, сколько контактов купили.</p></div>
+  </div>
+  <div class="card scroll">
+   <table class="stack">
+    <thead><tr><th>Цель</th><th>Зачем</th><th class="n">Ориентир, ₽</th></tr></thead>
+    <tbody id="goals"></tbody>
+   </table>
+   <p class="note" style="margin-top:10px">Ориентиры даём до старта, истории рекламы пока нет. Уточним после первых двух недель.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="channels">
+ <div class="in">
+  <h2>Пять кампаний: база и похожие на неё забирают почти половину бюджета</h2>
+  <p>Показываем рекламу по всей России. На конференции едут из других городов: человек из Твери или Казани ищет ближайшее событие в Москве или Петербурге. Отдельные кампании на эти два города можно добавить сверху, но сужать гео не будем. Всех, кто уже купил билет, из рекламы исключаем, список обновляется вместе с CRM.</p>
+  <div class="mix" id="mix"></div>
+  <div class="cards" style="margin-top:32px">
+   <div class="card"><h3>Самый тёплый кусок базы</h3><p>Те, кто покупал билеты на сентябрь и получил деньги обратно. Они уже хотели прийти. Для них сделаем отдельное объявление: «конференция переехала на февраль, места снова в продаже».</p></div>
+   <div class="card"><h3>211 участников: уже рабочий сегмент</h3><p>Яндекс узнаёт 80–90 % загруженных контактов, а минимум для сегмента 100. Если пришлёте и другие базы (платформа «Огонь», рассылка, бот), похожие аудитории станут точнее.</p></div>
+   <div class="card"><h3>Довод для компаний</h3><p>«Ведите команду: один счёт, договор и акты, НДС». В декабре добавляем «оплатите обучение из бюджета 2026 года». Цель здесь: запрос счёта.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="search">
+ <div class="in two">
+  <div>
+   <h2>Поиск: прямого спроса почти нет, поэтому берём дешёвые клики с потолком цены</h2>
+   <p>Цифры в таблице из прогноза Директа на месяц. Если покупать верхние позиции, весь подходящий поиск по Петербургу и Москве даст около 300 кликов за 60–120 тыс. ₽, и билет выйдет в 10–20 тыс. ₽. Поэтому ставим потолок цены клика и проверяем две недели.</p>
+   <ul>
+    <li><b>Бренд.</b> Защищаем название, это почти бесплатно.</li>
+    <li><b>Комьюнити.</b> Точная аудитория. В выдаче здесь статьи и курсы, поэтому минус-слова: что такое, кто это, вакансии, курсы, обучение, зарплата.</li>
+    <li><b>Мероприятия.</b> Клик до 80 ₽, лимит около 5 000 ₽ в неделю. Если за две недели билет выходит дороже 3 000 ₽, выключаем.</li>
+    <li><b>«Конференции 2027».</b> Вся Россия, клик до 40 ₽, тест. Таких запросов почти 20 тысяч в месяц в Москве и Петербурге и около 47 тысяч по стране.</li>
+    <li>Не берём «devrel» (ищут, что это такое) и «ивенты спб» (ищут досуг).</li>
+   </ul>
+  </div>
+  <div class="card scroll">
+   <table>
+    <thead><tr><th>Группа запросов</th><th class="n">СПб</th><th class="n">Москва</th><th class="n">Клик сверху, ₽</th></tr></thead>
+    <tbody id="kw"></tbody>
+   </table>
+   <p class="note" style="margin-top:10px">Показы в месяц по прогнозу Директа от 7 декабря 2026. С потолком цены объявления будут ниже в выдаче, и кликов станет меньше прогноза.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band deep" id="rivals">
+ <div class="in">
+  <h2>Конференций про сообщества на те же даты нет, и в рекламе по этой теме нет ни одной конференции</h2>
+  <div class="two">
+   <div>
+    <p><b>Реклама.</b> По запросам про комьюнити рекламируются курсы («Специалист», бизнес-школа ЕВРАЗа с заголовком «Конференция по комьюнити-менеджменту», хотя это курс) и сервисы для сообществ (1+1, «Просебя»). По HR и маркетингу в Петербурге видны семинары, MBA, агентства, бесплатные бизнес-встречи и EFEA. Конференций-конкурентов в рекламе нет, поэтому клики с потолком цены реально купить дёшево.</p>
+    <p><b>Органика.</b> По запросу «конференция по комьюнити менеджменту» easycomday.ru уже в топ-3, рядом Compot, «Мосты» и бесплатная онлайн-конференция «Комьюнити». По «комьюнити менеджмент» вся выдача состоит из статей «кто это» и курсов: люди учатся, а не ищут конференцию.</p>
+    <p>Почти все отраслевые форумы стоят 15–100 тыс. ₽, поэтому <b>«профильная конференция за 7 900 ₽» станет сильным доводом в объявлениях.</b> Сервисы для сообществ из рекламы можно позвать в партнёры.</p>
+    <p class="note">Выдача Яндекса по Петербургу, 7 декабря 2026, 4 запроса. Даты прошедших событий взяты из выдачи и подборок.</p>
+   </div>
+   <div class="scroll">
+    <table class="stack">
+     <thead><tr><th>Событие</th><th>Когда и где</th><th class="n">Билет</th></tr></thead>
+     <tbody id="rv"></tbody>
+    </table>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="budget">
+ <div class="in two">
+  <div>
+   <h2>Бюджет на весь период: три сценария</h2>
+   <p>Чем больше ваша база и чем раньше старт, тем ближе к верхней границе. На декабрь закладываем около трети бюджета, на праздники минимум, основное с 12 января.</p>
+   <p class="note">Оценка до старта, с НДС. Считали по цене билета из рекламы 1 500–3 000 ₽.</p>
+  </div>
+  <div class="card scroll">
+   <table>
+    <thead><tr><th>Сценарий</th><th class="n">Бюджет</th><th class="n">Билетов</th><th class="n">Контактов</th></tr></thead>
+    <tbody id="sc"></tbody>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="tech">
+ <div class="in">
+  <h2>Запуск через 7 дней после согласования</h2>
+  <p>1–2 дня уходит на договор и оплату счёта, около 5 дней на сборку кампаний. Вот что для этого нужно.</p>
+  <div class="cards" style="margin-top:22px">
+   <div class="card"><h3>Кабинет Директа заводим мы</h3><p>Создаём его в нашем агентском аккаунте. Для вас ничего не меняется: счёт оплачиваете так же, как напрямую Яндексу, без комиссий.</p></div>
+   <div class="card"><h3>CRM, связанная с Метрикой</h3><p>Оплаты картой и по счёту попадают в Метрику сами, с суммой. На них учится реклама, по ним считаем цену билета и исключаем купивших.</p></div>
+   <div class="card"><h3>Цели на сайте</h3><p>Формы открываются окнами, адрес страницы не меняется, поэтому цели ставим на события: открыл форму покупки, перешёл к оплате, оставил контакты, запросил счёт. Если после оплаты есть страница «спасибо», цель ставим и на неё.</p></div>
+   <div class="card"><h3>База для ретаргетинга</h3><p>Файл с почтами и телефонами: участники, платформа, рассылка, бот, сентябрьские покупатели. У людей должно быть согласие на обработку данных. В Яндекс Аудитории базу можно загрузить как есть или в зашифрованном виде.</p></div>
+   <div class="card"><h3>Доступ к Метрике</h3><p>Доступ к счётчику 111269881 на редактирование, чтобы настроить цели.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="site">
+ <div class="in two">
+  <div>
+   <h2>Сайт: семь правок, которые удешевят билет из рекламы</h2>
+   <p>Сайт сильный: понятная аудитория, программа, цены, отзывы, «письмо руководителю». Правки касаются рекламного трафика.</p>
+  </div>
+  <ol id="fixes"></ol>
+ </div>
+</section>
+
+<section class="band alt" id="questions">
+ <div class="in two">
+  <div>
+   <h2>Вопросы, без которых не собрать кампании</h2>
+   <p>Ответь, что знаешь сейчас, остальное уточним по ходу.</p>
+  </div>
+  <ol id="qs"></ol>
+ </div>
+</section>
+
+<footer class="band end">
+ <div class="in">
+  <h2>Дальше: ответы на вопросы, договор и счёт. Через 7 дней запускаем кампании</h2>
+  <p>Если согласуем до 8 декабря, стартуем 15-го: успеваем поймать декабрьские бюджеты компаний и собрать данные до праздников.</p>
+ </div>
+</footer>
+
+<script>
+{
+const phases=[
+ {d:'8–14 дек',t:'Подготовка',x:'1–2 дня договор и счёт, 5 дней сборка: цели, база, объявления, модерация',n:7,c:'#E3D0FF',k:'#252525'},
+ {d:'15–28 дек',t:'Старт',x:'база, похожие, сайт, поиск; довод «из бюджета 2026»',n:14,c:'#D3A3FF',k:'#252525'},
+ {d:'29 дек – 11 янв',t:'Праздники',x:'минимум, только ретаргетинг',n:14,c:'#3a352e',k:'#ffffff'},
+ {d:'12 янв – 5 фев',t:'Разгон',x:'все кампании, сроки повышения цены, «ПРО: осталось N мест»',n:25,c:'#D9FF65',k:'#252525'},
+ {d:'6–11 фев',t:'Финал',x:'ретаргетинг, онлайн-тариф, «второй день» для местных',n:6,c:'#AD52FF',k:'#ffffff'},
+ {d:'12–13 фев',t:'Конференция',x:'реклама выключена',n:2,c:'#FE9FB0',k:'#252525'}
+];
+document.getElementById('track').innerHTML=phases.map(p=>`<div class="seg" style="flex:${p.n};background:${p.c};color:${p.k}"><b>${p.n>=7?p.n+' дн.':''}</b><span>${p.n>=7?p.t:''}</span></div>`).join('');
+document.getElementById('phases').innerHTML=phases.map(p=>`<div><strong><i style="background:${p.c}"></i>${p.t}</strong>${p.d} · ${p.x}</div>`).join('');
+
+const goals=[['Оплата билета','главный результат','1 500–2 500'],['Запрос счёта от компании','несколько билетов сразу','2 000–4 000'],['Контакт «напомнить о цене»','дешёвый лид, дальше дожимаете вы','250–500'],['Переход к оплате','промежуточная цель, чтобы реклама быстрее училась','не считаем']];
+document.getElementById('goals').innerHTML=goals.map(g=>`<tr><td data-l="Цель"><b>${g[0]}</b></td><td data-l="Зачем">${g[1]}</td><td class="n" data-l="Ориентир, ₽">${g[2]}</td></tr>`).join('');
+
+const mix=[
+ ['Ретаргетинг по вашей базе','участники 2026, сентябрьские покупатели, платформа, рассылка, бот',20,1],
+ ['Ретаргетинг по сайту','открыли форму и не оплатили, смотрели тарифы, были за 30 дней',15,1],
+ ['Похожие на базу','вся Россия: на конференции едут из других городов',30,1],
+ ['Профессиональные аудитории','маркетинг, HR, продукт и DevRel, фаундеры; свои объявления для каждой роли',25,0],
+ ['Поиск','бренд, «комьюнити», мероприятия и «конференции 2027» с потолком цены клика',10,0]
+];
+document.getElementById('mix').innerHTML=mix.map(m=>`<div class="row"><div><span class="t">${m[0]}</span><small>${m[1]}</small></div><div class="bar"><i class="${m[3]?'l':''}" style="width:${m[2]/30*100}%"></i></div><span class="pct">${m[2]}%</span></div>`).join('');
+
+const kw=[['Бренд «изи ком дэй»','8','0','почти 0'],['Комьюнити: менеджмент, менеджер, управление сообществом','≈465','≈1 500','25–300'],['Мероприятия: HR- и маркетинговые конференции, нетворкинг','≈1 000','≈1 600','140–1 100'],['«Конференции 2027»','4 900','14 800','55–350'],['«Конференция комьюнити»','0','6','нет данных']];
+document.getElementById('kw').innerHTML=kw.map(k=>`<tr><td>${k[0]}</td><td class="n">${k[1]}</td><td class="n">${k[2]}</td><td class="n">${k[3]}</td></tr>`).join('');
+
+const rv=[['«Маркет и маркетологи 2027»: маркетинг в пищевой индустрии и ритейле','17–18 фев 2027, Петербург + онлайн','по запросу'],['EFEA: форум ивент-индустрии, рекламируется по HR-запросам','27–28 янв 2027, Петербург','от 24 000 ₽'],['«Мосты»: внутрикорпоративные сообщества, HR, внутренние коммуникации','авг 2026, Подмосковье','нет данных'],['«Комьюнити»: бесплатная онлайн-конференция о клубах и монетизации','онлайн','бесплатно'],['Compot: курсы комьюнити-менеджмента, конвентов с 2023 года нет','онлайн','нет данных'],['HR-события Петербурга: HR API, Персонал Экспо, РБК Human Centricity, Huntflow','2026, Петербург','от 0 ₽'],['ТОК от Точки, для предпринимателей','авг 2026, Москва и онлайн','2 900 / 7 900 ₽']];
+document.getElementById('rv').innerHTML=rv.map(r=>`<tr><td data-l="Событие"><b>${r[0]}</b></td><td data-l="Когда и где">${r[1]}</td><td class="n" data-l="Билет">${r[2]}</td></tr>`).join('');
+
+const sc=[['Тест','100 000 ₽','30–55','60–120'],['Базовый','200 000 ₽','60–110','120–250'],['Активный','350 000 ₽','100–180','200–400']];
+document.getElementById('sc').innerHTML=sc.map(s=>`<tr><td><b>${s[0]}</b></td><td class="n">${s[1]}</td><td class="n">${s[2]}</td><td class="n">${s[3]}</td></tr>`).join('');
+
+const fixes=['Даты повышения цены и таймер. «Напомним, когда цена вырастет» без срока не торопит купить.','Страница «спасибо» после оплаты. Если её пока нет, стоит добавить, чтобы Метрика видела покупку и на сайте.','Форма «напомнить» из 7 полей. Для дешёвого контакта хватит имени и почты или Telegram, остальные поля можно сделать необязательными.','Год 2027 на первом экране. Сейчас он виден только в подвале и FAQ.','Свой заголовок первого экрана для каждой роли (маркетинг, HR, продукт, фаундеры) по метке в ссылке из рекламы.','«211 участников, 8,2 из 10» и логотипы компаний поднять выше по странице.','Telegram менеджера рядом с «запросить счёт», чтобы компании быстро задавали вопросы.'];
+document.getElementById('fixes').innerHTML=fixes.map(f=>`<li>${f}</li>`).join('');
+
+const qs=['Какой бюджет на рекламу до 12 февраля и когда стартуем: в декабре или с 12 января?','Что для вас результат: оплаченный билет или контакт? Сколько готовы платить за один билет из рекламы?','Какая у вас CRM и можно ли связать её с Метрикой, чтобы оплаты попадали туда сами?','Какие базы есть кроме участников 2026: сентябрьские покупатели, платформа «Огонь», рассылка, бот? Есть ли согласие на обработку данных?','Сколько билетов уже продано, какой план и сколько мест в зале?','Когда и на сколько вырастет цена? Есть ли промокод, который можно дать в рекламе?','Есть ли страница «спасибо» после оплаты? И кто сможет поставить цели на сайт?','Какие слова, темы и формулировки нельзя использовать в объявлениях и креативах? Отдельно: бренды конкурентов, соавторов и партнёров, а также важные для вас слова и маркеры.','Какие платные каналы уже пробовали (VK, Telegram) и с какими цифрами?','Могут ли соавторы и партнёры поделиться своими базами или каналами для рекламы?'];
+document.getElementById('qs').innerHTML=qs.map(q=>`<li>${q}</li>`).join('');
+}
+</script>
+</body>
+</html>
